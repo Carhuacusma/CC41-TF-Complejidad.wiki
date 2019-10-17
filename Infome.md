@@ -1,6 +1,6 @@
-#Informe Trabajo Final
+# Informe Trabajo Final
 
-##Integrantes:
+## Integrantes:
 - Dante Moreno
 - Natalia Maury
 - Joaquín Galván
