@@ -1,3 +1,10 @@
+#Informe Trabajo Final
+
+##Integrantes:
+- Dante Moreno
+- Natalia Maury
+- Joaquín Galván
+
 1. Introducción
 2. Índice
 3. Objetivo del Estudiante (Student Outcome)
@@ -15,4 +22,7 @@ solución propuesta en el contexto global, impacto social, ambiental y económic
 9. Conclusiones (Indicando las ventajas y desventajas de los algoritmos considerados
 y brindando opiniones sobre los resultados obtenidos)
 10. Anexos
+
+
+
 11. Bibliografía
