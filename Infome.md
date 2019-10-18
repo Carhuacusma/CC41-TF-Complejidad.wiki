@@ -17,20 +17,45 @@ legales y éticos.
 ## Estado del Arte: De los algoritmos revisados para el trabajo
 
 ## Aporte: Demuestra ética profesional en el ejercicio de la profesión (analiza y muestra la importancia de hallar la complejidad algorítmica considerando a los algoritmos como tecnología)
+Una de las formas de en las que se demuestra el profesionalismo es utilizando la herramienta GitHub. En esta herramienta se presentan los commits del trabajo periódicamente para demostrar el progreso. También se utilizan Milestones e issues que se le asignan a cada integrante del grupo para terminar el trabajo a tiempo. Con GitHub se puede facilitar el trabajo grupal y a la vez demostrar profesionalismo al hacerlo. 
+
+La ética se demuestra con los commits donde se puede verificar el avance del trabajo y qué integrante realizó dicho avance. El trabajo debe ser avanzado y reportar los avances antes de que termine el Milestone. Al realizar los commits se demuestra compromiso y responsabilidad con el trabajo, además también demuestra puntualidad ya que se deben de realizar antes de que sea la fecha límite (Milestones). Si el trabajo se sube horas antes de la presentación, no demuestra ética ni profesionalismo porque sería un descuido por parte del equipo no reportar ningún avance, lo que puede generar dudas sobre su originalidad. 
 
 ## Diseño de Aplicativo para Pruebas: Presenta pseudocódigo de algoritmos que resuelvan el problema tratado, y demuestra responsabilidad en el diseño, implementación y validación de la solución y casos de prueba.
 ### Algoritmo Natalia
+(Pseudocódigo)
 
 ### Algoritmo Dante
+(Pseudocódigo)
 
 ### Algoritmo Joaquín
+(Pseudocódigo)
 
 ## Validación de Resultados y Discusión: Muestra tablas comparativas del consumo de recursos de memoria y tiempo.
+Para realizar la validación de resultados se realizaran tablas comparativas del consumo de recursos como la memoria y el tiempo.
 
 ## Conclusiones y Trabajos Futuros: Emite juicios considerando el impacto de la solución propuesta en el contexto global, impacto social, ambiental y económico
+La solución presentada tiene diversos impactos en diferentes ámbitos como el global, social, ambiental y económico, por lo que se expicará detalladamente cada uno de ellos a continuación:
+
+### Impacto social:
+
+### Impacto ambiental:
+
+### Impacto global:
+
+### Impacto económico:
 
 ## Conclusiones (Indicando las ventajas y desventajas de los algoritmos considerados y brindando opiniones sobre los resultados obtenidos)
 
 ## Anexos
+### Profesionalismo:
+Según Concepto.de, profesionalismo es la forma de desarrollar una actividad profesional con un compromiso total, siguiendo pautas preestablecidas socialmente, responsabilidad y mesura. Para considerar que una persona ha realizado un trabajo de manera profesional se deben cumplir diversos requisitos. Uno de los requisitos es demostrar un compromiso mayor a lo normal en el trabajo. Otro de ellos es el uso del vocabulario adecuado en la comunicación, la puntualidad con las fechas establecidas, y ética profesional (Concepto.de; S/F).
+
+### Ética:
+Según Concepto.de, la ética profesional se basa en el conjunto de normas y valores para mejorar el desarrollo de las actividades profesionales. Se encarga de desarrollar las pautas del desarrollo laboral mediante valores universales como la puntualidad, responsabilidad, estudio, constancia, concentración, carácter, etc. Dichos valores son centrados para la práctica laboral. Si se cumplen con todos los valores y normas, se demostrará que el trabajo realizado es digno, probando su honestidad y moral, lo que es importante para el futuro. La ética profesional también puede ser complementada con los valores individuales del profesional y el código oficial de ética permitiendo al individuo tomar mejores decisiones en el trabajo (Concepto.de; S/F).
+
 
 ## Bibliografía
+Concepto.de (S/F). Ética profesional. Recuperado de https://concepto.de/etica-profesional/ [Consultado el 17 de octubre del 2019].
+
+Concepto.de (S/F). Profesionalismo. Recuperado de https://concepto.de/profesionalismo/ [Consultado el 17 de octubre del 2019].
