@@ -8,13 +8,15 @@
 ## Introducción:
 Durante el ciclo se han visto diversos algoritmos para realizar programas eficientes y de complejidad baja en su peor caso. Para ello se utilizan estragegias como fuerza bruta, backtracking, programación dinámica, uso de grafos, etc. Por este motivo para resolver el problema de epaquetamiento propuesto en el trabajo final se utilizarán los algoritmos aprendidos durante el ciclo académico para que sea lo más eficiente posible. Cada integrante del grupo deberá presentar una solución diferente al mismo problema.
 
-## Índice:
-
 ## Objetivo del Estudiante (Student Outcome)
 Todos los integrantes del grupo estudian ciencias de la computación, por lo que el objetivo del estudiante es reconocer las responsabilidades profesionales y tomar decisiones informadas sobre prácticas de computación basadas en principios
 legales y éticos.
 
 ## Estado del Arte: De los algoritmos revisados para el trabajo
+### Historia del problema
+El problema propuesto en el trabajo final es conocido con diversos nombres como el problema de la mochila, problema de embalaje de contenedores, problema de anidamiento, etc. Sin embargo, este problema fue propuesto por en los 21 problemas de NP-Completos de Richard Karp en el siglo XX. El problema en si consiste en maximizar el valor que se almacenará en el contenedor sin exceder el peso o capacidad máxima de este (Wikipedia; 2019). 
+
+Para resolver este problema han surgido diversos algoritmos con diferentes técnicas pero la más óptima es la que utiliza programación dinámicao o algoritmos voraces. Este tipo de programación es como un divide y vencerás, pero la diferencia es que se evalua cada elemento una sola vez y si forma parte de la solución será considerado, pero en caso no lo forme será descartado de inmediato y ya no será tomado en cuenta para la solución al problema. También se puede resolver este problema en tiempo lineal utilizando optimizació (Wikipedia; 2019).
 
 ## Aporte: Demuestra ética profesional en el ejercicio de la profesión (analiza y muestra la importancia de hallar la complejidad algorítmica considerando a los algoritmos como tecnología)
 Una de las formas de en las que se demuestra el profesionalismo es utilizando la herramienta GitHub. En esta herramienta se presentan los commits del trabajo periódicamente para demostrar el progreso. También se utilizan Milestones e issues que se le asignan a cada integrante del grupo para terminar el trabajo a tiempo. Con GitHub se puede facilitar el trabajo grupal y a la vez demostrar profesionalismo al hacerlo. 
@@ -61,3 +63,5 @@ Según Concepto.de, la ética profesional se basa en el conjunto de normas y val
 Concepto.de (S/F). Ética profesional. Recuperado de https://concepto.de/etica-profesional/ [Consultado el 17 de octubre del 2019].
 
 Concepto.de (S/F). Profesionalismo. Recuperado de https://concepto.de/profesionalismo/ [Consultado el 17 de octubre del 2019].
+
+Wikipedia (2019). Problema de la mochila. Recuperado de https://es.wikipedia.org/wiki/Problema_de_la_mochila [Consultado el 21 de octubre del 2019]
