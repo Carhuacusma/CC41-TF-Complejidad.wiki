@@ -13,7 +13,6 @@ Todos los integrantes del grupo estudian ciencias de la computación, por lo que
 legales y éticos.
 
 ## Estado del Arte: De los algoritmos revisados para el trabajo
-### Historia del problema
 El problema propuesto en el trabajo final es conocido con diversos nombres como el problema de la mochila, problema de embalaje de contenedores, problema de anidamiento, etc. Sin embargo, este problema fue propuesto por en los 21 problemas de NP-Completos de Richard Karp en el siglo XX. El problema en si consiste en maximizar el valor que se almacenará en el contenedor sin exceder el peso o capacidad máxima de este (Wikipedia; 2019). 
 
 Para resolver este problema han surgido diversos algoritmos con diferentes técnicas pero la más óptima es la que utiliza programación dinámicao o algoritmos voraces. Este tipo de programación es como un divide y vencerás, pero la diferencia es que se evalua cada elemento una sola vez y si forma parte de la solución será considerado, pero en caso no lo forme será descartado de inmediato y ya no será tomado en cuenta para la solución al problema. También se puede resolver este problema en tiempo lineal utilizando optimizació (Wikipedia; 2019).
