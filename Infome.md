@@ -20,14 +20,23 @@ Para resolver este problema han surgido diversos algoritmos con diferentes técn
 ## Aporte: Demuestra ética profesional en el ejercicio de la profesión (analiza y muestra la importancia de hallar la complejidad algorítmica considerando a los algoritmos como tecnología)
 Una de las formas de en las que se demuestra el profesionalismo es utilizando la herramienta GitHub. En esta herramienta se presentan los commits del trabajo periódicamente para demostrar el progreso. También se utilizan Milestones e issues que se le asignan a cada integrante del grupo para terminar el trabajo a tiempo. Con GitHub se puede facilitar el trabajo grupal y a la vez demostrar profesionalismo al hacerlo. 
 
-La ética se demuestra con los commits donde se puede verificar el avance del trabajo y qué integrante realizó dicho avance. El trabajo debe ser avanzado y reportar los avances antes de que termine el Milestone. Al realizar los commits se demuestra compromiso y responsabilidad con el trabajo, además también demuestra puntualidad ya que se deben de realizar antes de que sea la fecha límite (Milestones). Si el trabajo se sube horas antes de la presentación, no demuestra ética ni profesionalismo porque sería un descuido por parte del equipo no reportar ningún avance, lo que puede generar dudas sobre su originalidad. 
+La ética se demuestra con los commits donde se puede verificar el avance del trabajo y qué integrante realizó dicho avance. El trabajo debe ser avanzado y reportar los avances antes de que termine el Milestone. Al realizar los commits se demuestra compromiso y responsabilidad con el trabajo, además también demuestra puntualidad ya que se deben de realizar antes de que sea la fecha límite (Milestones). Si el trabajo se sube horas antes de la presentación, no demuestra ética ni profesionalismo porque sería un descuido por parte del equipo no reportar ningún avance, lo que puede generar dudas sobre su originalidad. Además, se realizó investigación de ciertos temas y para demostrar la honestidad y dar crédito al autor original al que le pertenece la información se utilizan las referencias cortas. 
 
 ## Diseño de Aplicativo para Pruebas: Presenta pseudocódigo de algoritmos que resuelvan el problema tratado, y demuestra responsabilidad en el diseño, implementación y validación de la solución y casos de prueba.
 Debido a que el grupo está compuesto de tres integrantes, se deberá presentar una solución diferente por integrante. A continuación estarán los pseudocódigos de cada miembro del grupo y la lógica explicada de cada algorítmo.
 
 ### Algoritmo Natalia
-Debido a que la solución más óptima utiliza programación dinámica, se implementará una solución que combine programación dinámica y fuerza bruta. A continuación se mostrará el pseudocódigo:
+Debido a que la solución más óptima utiliza programación dinámica, se implementará una solución que combine programación dinámica y fuerza bruta.
 
+Las estructuras a utilizar son:
+* arrCajas = vector que contiene todas las cajas.
+* VecPesos = vector donde contiene los pesos de las cajas ordenados de menor a mayor.
+* VecCajasCont = Vector con las cajas a poner en el contenedor.
+* VecCont = Vector que contenga los "VecCajasCont" para tener cuántos contenedores se usaron.
+* Vc = volumen de la caja actual a evaluar.
+* Vol = volumen del contenedor disponible (Cada vez que se pone una caja, se el volumen de la caja con el volumen disponible para saber cuánto espacio disponible queda).
+
+A continuación se mostrará el pseudocódigo:
 (Pseudocódigo)
 
 ### Algoritmo Dante
