@@ -26,6 +26,8 @@ La ética se demuestra con los commits donde se puede verificar el avance del tr
 Debido a que el grupo está compuesto de tres integrantes, se deberá presentar una solución diferente por integrante. A continuación estarán los pseudocódigos de cada miembro del grupo y la lógica explicada de cada algorítmo.
 
 ### Algoritmo Natalia
+Debido a que la solución más óptima utiliza programación dinámica, se implementará una solución que combine programación dinámica y fuerza bruta. A continuación se mostrará el pseudocódigo:
+
 (Pseudocódigo)
 
 ### Algoritmo Dante
