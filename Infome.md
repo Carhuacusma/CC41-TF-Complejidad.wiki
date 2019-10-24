@@ -37,7 +37,18 @@ Las estructuras a utilizar son:
 * Vol = volumen del contenedor disponible (Cada vez que se pone una caja, se el volumen de la caja con el volumen disponible para saber cuánto espacio disponible queda).
 
 A continuación se mostrará el pseudocódigo:
-(Pseudocódigo)
+def AlgoritmoNatalia(vol, arrCajas):
+VecPesos = [0] * len(arrCajas)
+VecCajasCont = []
+VecCont = []
+Vc = 0
+
+for i in range(len(arrCajas)):
+VecPesos = arrCajas[i]
+
+sort(VecPesos)
+
+
 
 ### Algoritmo Dante
 (Pseudocódigo)
