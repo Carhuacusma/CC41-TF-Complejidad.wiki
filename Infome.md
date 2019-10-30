@@ -45,7 +45,7 @@ Las estructuras a utilizar son:
 
 * ejey = vector para saber la cantidad de espacio disponible en el eje y del contenedor. Si el espacio no está siendo utilizado, tendrá el valor de 0. Si el espacio está siendo utilizado, tendrá el valor de 1. Esto se utilizará para poder mostrar el espacio utilizado del contenedor y saber su disponibilidad.
 
-ejez = vector para saber la cantidad de espacio disponible en el eje z del contenedor. Si el espacio no está siendo utilizado, tendrá el valor de 0. Si el espacio está siendo utilizado, tendrá el valor de 1. Esto se utilizará para poder mostrar el espacio utilizado del contenedor y saber su disponibilidad.
+* ejez = vector para saber la cantidad de espacio disponible en el eje z del contenedor. Si el espacio no está siendo utilizado, tendrá el valor de 0. Si el espacio está siendo utilizado, tendrá el valor de 1. Esto se utilizará para poder mostrar el espacio utilizado del contenedor y saber su disponibilidad.
 
 A continuación se mostrará el pseudocódigo:
 
@@ -90,6 +90,8 @@ Según Concepto.de, profesionalismo es la forma de desarrollar una actividad pro
 
 ### Ética:
 Según Concepto.de, la ética profesional se basa en el conjunto de normas y valores para mejorar el desarrollo de las actividades profesionales. Se encarga de desarrollar las pautas del desarrollo laboral mediante valores universales como la puntualidad, responsabilidad, estudio, constancia, concentración, carácter, etc. Dichos valores son centrados para la práctica laboral. Si se cumplen con todos los valores y normas, se demostrará que el trabajo realizado es digno, probando su honestidad y moral, lo que es importante para el futuro. La ética profesional también puede ser complementada con los valores individuales del profesional y el código oficial de ética permitiendo al individuo tomar mejores decisiones en el trabajo (Concepto.de; S/F).
+
+### Programación dinámica:
 
 
 ## Bibliografía
