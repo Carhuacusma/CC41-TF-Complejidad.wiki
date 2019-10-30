@@ -30,13 +30,25 @@ Debido a que la solución más óptima utiliza programación dinámica, se imple
 
 Las estructuras a utilizar son:
 * arrCajas = vector que contiene todas las cajas.
+
 * VecPesos = vector donde contiene los pesos de las cajas ordenados de menor a mayor.
+
 * VecCajasCont = Vector con las cajas a poner en el contenedor.
+
 * VecCont = Vector que contenga los "VecCajasCont" para tener cuántos contenedores se usaron.
+
 * Vc = volumen de la caja actual a evaluar.
+
 * Vol = volumen del contenedor disponible (Cada vez que se pone una caja, se el volumen de la caja con el volumen disponible para saber cuánto espacio disponible queda).
 
+* ejex = vector para saber la cantidad de espacio disponible en el eje x del contenedor. Si el espacio no está siendo utilizado, tendrá el valor de 0. Si el espacio está siendo utilizado, tendrá el valor de 1. Esto se utilizará para poder mostrar el espacio utilizado del contenedor y saber su disponibilidad.
+
+* ejey = vector para saber la cantidad de espacio disponible en el eje y del contenedor. Si el espacio no está siendo utilizado, tendrá el valor de 0. Si el espacio está siendo utilizado, tendrá el valor de 1. Esto se utilizará para poder mostrar el espacio utilizado del contenedor y saber su disponibilidad.
+
+ejez = vector para saber la cantidad de espacio disponible en el eje z del contenedor. Si el espacio no está siendo utilizado, tendrá el valor de 0. Si el espacio está siendo utilizado, tendrá el valor de 1. Esto se utilizará para poder mostrar el espacio utilizado del contenedor y saber su disponibilidad.
+
 A continuación se mostrará el pseudocódigo:
+
 def AlgoritmoNatalia(vol, arrCajas):
 VecPesos = [0] * len(arrCajas)
 VecCajasCont = []
