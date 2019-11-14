@@ -63,7 +63,16 @@ sort(VecPesos)
 
 
 ### Algoritmo Dante
-(Pseudocódigo)
+Debido a la elevada complejidad de resolver el problema de empaquetamiento en tres dimensiones de manera eficiente, el planteamiento que se ha tenido busca evitar elevar demasiado el tiempo de cálculo aplicando programación dinámica. Esto implica que se necesitará memoria.
+
+Debido a que pueden existir distintas cajas del mismo modelo, se usa una indexación simple con un arreglo de identificadores:
+arrID = [['A', (tamaño en x, tamaño en y, tamaño en z)],
+         ['B', (tamaño en x, tamaño en y, tamaño en z)], ...] 
+Así, el parámetro de las funciones de cálculo reduce su tamaño, consistiendo de un cajas representadas como
+
+caja = [(id, rotación), (posición en x, posición en y, posición en z)]
+
+donde id es el índice en arrID que contiene la información de tamaño e identificador. El uso de duplas y tripletas propone evitar confusión en el acceso de datos del código.
 
 ### Algoritmo Joaquín
 (Pseudocódigo)
