@@ -93,6 +93,7 @@ La solución presentada tiene diversos impactos en diferentes ámbitos como el g
 ### Impacto social:
 
 ### Impacto ambiental:
+El problema de empaquetamiento se ve reflejado en la organización de paquetes en contenedores de cualquier tipo. Por ejemplo, en barcos que transportan carga internacional en grandes contenedores, una mejora en la administración de espacio no solo disminuiría los costos al poder llevar más carga. También reduciría la cantidad de viajes necesarios para llevar estos productos, disminuyendo consumo de combustibles, e incluso el riesgo de derrames contaminantes al tener menos tráfico en el mar.
 
 ### Impacto global:
 
