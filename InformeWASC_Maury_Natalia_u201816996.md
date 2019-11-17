@@ -4,16 +4,70 @@
 Durante el ciclo se han visto diversos algoritmos para realizar programas eficientes y de complejidad baja en su peor caso. Para ello se utilizan estrategias como fuerza bruta, backtracking, programación dinámica, uso de grafos, etc. Por este motivo para resolver el problema de empaquetamiento propuesto en el trabajo final se utilizarán los algoritmos aprendidos durante el ciclo académico para que sea lo más eficiente posible. Cada integrante del grupo deberá presentar una solución diferente al mismo problema.
 
 ## Marco teórico
+Para poder resolver el problema del trabajo final se han aplicado algunos de los conceptos aprendidos en el curso que se definirán a continuación:
+
+### Fuerza bruta: 
+Esta es una de las técnicas aplicadas para resolver problemas en espacios de búsqueda. Fuerza Bruta prueba todas las opciones posibles para resolver el problema y aquí se mide la fuerza de la computadora. Se recomienda utilizar en problemas de menor escala porque se basa en probar todas las posibles opciones para resolver el problema. Por ello, si se aplica en un problema de una escala mayor, como probará todas las opciones para resolver el problema su complejidad en su peor caso aumentará.
+
+### Backtracking:
+Es una técnica utilizada para resolver problemas que requieren un espacio de búsqueda. Esta técnica utiliza los legales para verificar si el estado es posible, y en caso sea continúa recursivamente para ver si por ese estado se puede llegar al estado objetivo. En caso se llegue a un estado en el que no se llegará a la solución, regresa al estado anterior para probar siguiente estado. Se recomienda utilizar mayormente en problemas de mayor escala porque se basa en la recursividad para resolver el problema. Por ello, si se aplica en un problema de una escala menor o muy pequeña, por la recursividad hará que la complejidad del problema en su peor caso aumente. Para calcular la complejidad se debe de utilizar el teorema maestro para el caso de la recursividad. 
+
+### Divide y vencerás:
+Si un problema al dividirlo, los sub-problemas son iguales al problema inicial; entonces el problema inicial puede resolverse al resolver los sub-problemas. Para poder realizar esto, los sub-problemas deben ser resueltos de forma recursiva y luego combinarlos para poder resolver el problema inicial planteado.
+
+### Programación Dinámica:
+Esta estrategia combina el concepto de la estrategía divide y vencerás pero superpone los subproblemas encontrados para que así la solución al problema pueda ser trivial. 
 
 ## Objetivo
 Todos los integrantes del grupo estudian ciencias de la computación, por lo que el objetivo del estudiante es reconocer las responsabilidades profesionales y tomar decisiones informadas sobre prácticas de computación basadas en principios legales y éticos.
 
 ## Interpretación
+La técnica que se utilizó para resolver el problema del trabajo final fue programación dinámica. 
+- Como interpreta las técnicas que utilizo para su trabajo final? Es decir, para que sirven dichas técnicas, por ejemplo el algoritmo de Dijkstra sirve para encontrar la ruta mas corta a un destino.
+- Que utilidad real tiene alguna(s) de las técnicas que utilizo para su trabajo final? Por ejemplo el algoritmo de Bellman-Ford se usa en el protocolo de enrutamiento de los routers (RIP)
+
 
 ## Representación
+Para representar los datos se utilizaron diversas estructuras de datos que se explicaran a continuación: 
+* Paralelepípedo = clase que representa las cajas que se ponen en el contenedor, donde sus atributos son el ancho, el largo, el alto, la orientación, el tipo de caja, y el identificador de la caja.
+
+* MyRec = vector que representa a todas las cajas a evaluar para poner en el contenedor. El tipo de dato que utiliza es la clase paralelepípedo y el su tamaño es el número de cajas (n) ingresado mediante archivos o input por teclado.
+
+* cc = vector que contiene las cajas que se han puesto en un contenedor
+
+* cn = vector que contiene las cajas que no entraron en el contenedor y serán reevaluadas
+ 
+Para representar el espacio del contenedor, se dividió el espacio en matrices de los planos coordenado. Hay una matriz que representa el plano XY, otra matriz que representa el plano XZ, y otra matriz que representa el plano YZ del contenedor.:
+* PlanoXY = matriz que representa el plano xy del contenedor donde se considera su ancho (eje x) y el largo (eje y) del contenedor. La matriz está inicializada en 0 porque el contenedor está vacío. Cuando se se utiliza un espacio de la matriz se cambia el valor a 1.
+
+* PlanoXZ = matriz que representa el plano xz del contenedor donde se considera su ancho (eje x) y el largo (eje y) del contenedor. La matriz está inicializada en 0 porque el contenedor está vacío. Cuando se se utiliza un espacio de la matriz se cambia el valor a 1.
+
+* PlanoYZ = matriz que representa el plano yz del contenedor donde se considera su ancho (eje x) y el largo (eje y) del contenedor. La matriz está inicializada en 0 porque el contenedor está vacío. Cuando se se utiliza un espacio de la matriz se cambia el valor a 1.
+
+Otras variables utilizadas para elaborar la solución son:
+* vc = variable que contiene el volumen de la caja a evaluar
+
+* vd = variable que contiene el volumen dispobible del contenedor
+
+* vo = variable que contiene el volumen ocupado del contenedor
+
+* v = variable que contiene el volumen total del contenedor (antes de colocar alguna caja).
+
+* c = variable que contiene cuántos contenedores se utilizaron para resolver el problema
+
+Para poder visualizar el resultado donde se muestra el resultado de todas las cajas que hay en el contenedor, se ha utilizado unos planos coordenados que muestran objetos en el espacio. Es decir, se ha utilizado un plano con 3 dimensiones: eje x, eje y, eje z.  
 
 ## Cálculo
+Para medir cuantitativamente el rendimiento de la solución del trabajo final se tomarán en cuenta los recursos utilizados que son la memoria y el tiempo de ejecución. En el caso de la memoria, se hará una tabla donde se compararán los recursos usados y cuánta memoria utiliza cada uno. Para el tiempo se considerará su complejidad en el peor caso, es decir en su notación Big O.
+
+Para visualizar la tabla que contiene los datos de memoria: 
 
 ## Análisis
+El tiempo brindado para resolver el trabajo final afecta su desarrollo
+- ¿Cómo cree que afecta el tiempo de desarrollo a su trabajo final? Pudo conseguir su objetivo trazado?, sino cuánto tiempo más hubiera necesitado para ello
+
+Para resolver el problema planteado creo que existen métodos que dan una solución más óptima que la presentada pero debido a la complejidad, la solución que más óptima hasta el momento utiliza optimización y programación dinámica. La técnica utilizada para intentar resolver el problema fue con programación dinámica
+- ¿Cree que existen mejores métodos para solucionar el (los) problemas que encontró para su trabajo final?
 
 ## Conclusiones
+Debido a que el problema presentado forma parte de los 21 porblemas NP completos de Richard Karp, aún no tiene una solucón  óptima. Por ello, en el algoritmo se intentó resolver el problema de la manera más eficiente posible intentando reducir su complejidad lo mayor que se puede. La desventaja de utilizar el algoritmo es que utiliza gran cantidad de rexursos de memoria para su solución. La ventaja del algoritmo es (aún falta descubrirla).
