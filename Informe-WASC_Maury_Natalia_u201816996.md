@@ -63,10 +63,9 @@ Para medir cuantitativamente el rendimiento de la solución del trabajo final se
 Para visualizar la tabla que contiene los datos de memoria: 
 
 ## Análisis
-El tiempo brindado para resolver el trabajo final afecta su desarrollo
-- ¿Cómo cree que afecta el tiempo de desarrollo a su trabajo final? Pudo conseguir su objetivo trazado?, sino cuánto tiempo más hubiera necesitado para ello
+El tiempo brindado para resolver el trabajo final afecta el desarrollo y la calidad de la solución presentada. El problema es uno cuya dificultad es muy alta porque pertenece a la lista de los problemas de Karp, debido a ello la lógica para plantear la solución del algoritmo fue difíciil de obtener y tardó tiempo encontrarla. Por este motivo, el tiempo para realizar el trabajo no permitirá hacer las pruebas con números grandes porque el tiempo de ejecución sería de horas, días o semanas. El algoritmo presenta una complejidad bastante alta por lo que no se pudieron realizar este tipo de pruebas. El objetivo trazado no se cumplió en su totalidad porque algunos elementos de los hitos presentados no estaban completos, por ello el principio de ética no se cumple en su totalidad. Para poder finalizar el trabajo completamente por el desafío que presenta se habría necesitado un par de semanas más y así se habrían podido realizar pruebas más exaustivas para comprobar si la solución se podría optimizar y mejorar para ese tipo de casos.
 
-Para resolver el problema planteado creo que existen métodos que dan una solución más óptima que la presentada pero debido a la complejidad, la solución que más óptima hasta el momento utiliza optimización y programación dinámica. La técnica utilizada para intentar resolver el problema fue con programación dinámica
+Para resolver el problema planteado creo que existen métodos que dan una solución más óptima que la presentada pero debido a la complejidad, la solución que más óptima hasta el momento utiliza optimización y programación dinámica. La técnica utilizada para intentar resolver el problema fue con programación dinámica pero se utilizaron muchos recursos de memoria. 
 - ¿Cree que existen mejores métodos para solucionar el (los) problemas que encontró para su trabajo final?
 
 ## Conclusiones
