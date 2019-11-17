@@ -26,40 +26,50 @@ La ética se demuestra con los commits donde se puede verificar el avance del tr
 Debido a que el grupo está compuesto de tres integrantes, se deberá presentar una solución diferente por integrante. A continuación estarán los pseudocódigos de cada miembro del grupo y la lógica explicada de cada algorítmo.
 
 ### Algoritmo Natalia
-Debido a que la solución más óptima utiliza programación dinámica, se implementará una solución que combine programación dinámica y fuerza bruta.
+Debido a que la solución más óptima utiliza programación dinámica, se implementará una solución que utiliza programación dinámica en su solución. La programación dinámica utiliza divide y vencerás donde superpone las soluciones a los subproblemas y así encontrar la solución al problema mayor de una forma más trivial. La lógica del algoritmo es que utilizará las matrices de los planos para verificar el espacio disponible en el contenedor. Si la caja no entra, será agregada al vector de cajas que no entraron en el contenedor que luego serán reevaluadas. En caso la caja sí entre en el contenedor será agregada al vector de cajas del contenedor. 
 
 Las estructuras a utilizar son:
-* arrCajas = vector que contiene todas las cajas.
+* MyRec= vector que contiene todas las cajas.
 
-* VecPesos = vector donde contiene los pesos de las cajas ordenados de menor a mayor.
+* cc = vector que contiene las cajas que se han puesto en un contenedor
 
-* VecCajasCont = Vector con las cajas a poner en el contenedor.
+* cn = vector que contiene las cajas que no entraron en el contenedor y serán reevaluadas
 
 * VecCont = Vector que contenga los "VecCajasCont" para tener cuántos contenedores se usaron.
 
 * Vc = volumen de la caja actual a evaluar.
 
+* avc = volumen de la caja del vector "cn" a evaluar
+
 * Vol = volumen del contenedor disponible (Cada vez que se pone una caja, se el volumen de la caja con el volumen disponible para saber cuánto espacio disponible queda).
 
-* ejex = vector para saber la cantidad de espacio disponible en el eje x del contenedor. Si el espacio no está siendo utilizado, tendrá el valor de 0. Si el espacio está siendo utilizado, tendrá el valor de 1. Esto se utilizará para poder mostrar el espacio utilizado del contenedor y saber su disponibilidad.
+* PlanoXY = matriz que representa el plano xy del contenedor donde se considera su ancho (eje x) y el largo (eje y) del contenedor. La matriz está inicializada en 0 porque el contenedor está vacío. Cuando se se utiliza un espacio de la matriz se cambia el valor a 1.
 
-* ejey = vector para saber la cantidad de espacio disponible en el eje y del contenedor. Si el espacio no está siendo utilizado, tendrá el valor de 0. Si el espacio está siendo utilizado, tendrá el valor de 1. Esto se utilizará para poder mostrar el espacio utilizado del contenedor y saber su disponibilidad.
+* PlanoXZ = matriz que representa el plano xz del contenedor donde se considera su ancho (eje x) y el largo (eje y) del contenedor. La matriz está inicializada en 0 porque el contenedor está vacío. Cuando se se utiliza un espacio de la matriz se cambia el valor a 1.
 
-* ejez = vector para saber la cantidad de espacio disponible en el eje z del contenedor. Si el espacio no está siendo utilizado, tendrá el valor de 0. Si el espacio está siendo utilizado, tendrá el valor de 1. Esto se utilizará para poder mostrar el espacio utilizado del contenedor y saber su disponibilidad.
+* PlanoYZ = matriz que representa el plano yz del contenedor donde se considera su ancho (eje x) y el largo (eje y) del contenedor. La matriz está inicializada en 0 porque el contenedor está vacío. Cuando se se utiliza un espacio de la matriz se cambia el valor a 1.
 
 A continuación se mostrará el pseudocódigo:
 
-def AlgoritmoNatalia(vol, arrCajas):
-VecPesos = [0] * len(arrCajas)
-VecCajasCont = []
-VecCont = []
-Vc = 0
+def AlgoritmoNatalia(Ancho, Alto, Largo, MyRec, cc, cn):
+    PlanoXY = [[0] * ancho for _ in range(largo)]
+    PlanoXZ = [[0] * ancho for _ in range(alto)]
+    PlanoYZ = [[0] * largo for _ in range(alto)]
 
-for i in range(len(arrCajas)):
-VecPesos = arrCajas[i]
+    v = Ancho * Alto * Largo     
+    vo = 0                       
+    vd = v                       
+    c = 1                        
+    m = len(cc)                  
+    dxy = 0                      
+    dxz = 0                      
+    dyz = 0
 
-sort(VecPesos)
 
+    for i in range(MyRec):
+       vc = MyRec[i].ancho * MyRec[i].largo * MyRec[i].alto
+       if vc <= vd:
+          
 
 
 ### Algoritmo Dante
@@ -108,10 +118,21 @@ Según Concepto.de, profesionalismo es la forma de desarrollar una actividad pro
 ### Ética:
 Según Concepto.de, la ética profesional se basa en el conjunto de normas y valores para mejorar el desarrollo de las actividades profesionales. Se encarga de desarrollar las pautas del desarrollo laboral mediante valores universales como la puntualidad, responsabilidad, estudio, constancia, concentración, carácter, etc. Dichos valores son centrados para la práctica laboral. Si se cumplen con todos los valores y normas, se demostrará que el trabajo realizado es digno, probando su honestidad y moral, lo que es importante para el futuro. La ética profesional también puede ser complementada con los valores individuales del profesional y el código oficial de ética permitiendo al individuo tomar mejores decisiones en el trabajo (Concepto.de; S/F).
 
+### Fuerza Bruta:
+Esta es una de las técnicas aplicadas para resolver problemas en espacios de búsqueda. Fuerza Bruta prueba todas las opciones posibles para resolver el problema y aquí se mide la fuerza de la computadora. Se recomienda utilizar en problemas de menor escala porque se basa en probar todas las posibles opciones para resolver el problema. Por ello, si se aplica en un problema de una escala mayor, como probará todas las opciones para resolver el problema su complejidad en su peor caso aumentará.
+
+### Backtracking:
+Es una técnica utilizada para resolver problemas que requieren un espacio de búsqueda. Esta técnica utiliza los legales para verificar si el estado es posible, y en caso sea continúa recursivamente para ver si por ese estado se puede llegar al estado objetivo. En caso se llegue a un estado en el que no se llegará a la solución, regresa al estado anterior para probar siguiente estado. Se recomienda utilizar mayormente en problemas de mayor escala porque se basa en la recursividad para resolver el problema. Por ello, si se aplica en un problema de una escala menor o muy pequeña, por la recursividad hará que la complejidad del problema en su peor caso aumente. Para calcular la complejidad se debe de utilizar el teorema maestro para el caso de la recursividad.
+
+### Divide y vencerás:
+Si un problema al dividirlo, los sub-problemas son iguales al problema inicial; entonces el problema inicial puede resolverse al resolver los sub-problemas. Para poder realizar esto, los sub-problemas deben ser resueltos de forma recursiva y luego combinarlos para poder resolver el problema inicial planteado.
+
 ### Programación dinámica:
 
 
 ## Bibliografía
+Cormen, T. H., Leiserson, C. E., Rivest, R. L., and Stein, C. (2009). Introduction to Algorithms, 3rd Edition. MIT Press
+
 Concepto.de (S/F). Ética profesional. Recuperado de https://concepto.de/etica-profesional/ [Consultado el 17 de octubre del 2019].
 
 Concepto.de (S/F). Profesionalismo. Recuperado de https://concepto.de/profesionalismo/ [Consultado el 17 de octubre del 2019].
