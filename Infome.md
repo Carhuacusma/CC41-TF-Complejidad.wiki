@@ -73,6 +73,13 @@ Así, el parámetro de las funciones de cálculo reduce su tamaño, consistiendo
 caja = [(id, rotación), (posición en x, posición en y, posición en z)]
 
 donde id es el índice en arrID que contiene la información de tamaño e identificador. El uso de duplas y tripletas propone evitar confusión en el acceso de datos del código.
+El mayor problema con aplicar programación dinámica es el manejo de memoria.Por eso, en lugar de ocupar variables en las tablas que caracterizan este acercamiento a los problemas, se usarán archivos auxiliares que ocupan espacio en ROM, mas no en RAM. En estos archivos se guardarán las "pilas" de cajas hipotéticas.
+Esto último se plantea con la matriz _waste_ para cada plancha; que tiene como dimensiones las cajas que se buscan ordenar y las 6 rotaciones posibles. Guarda el máximo espacio libre en x, y, z. 
+Así, el algoritmo:
+busca la primera opción (greedy) de la tabla con la que pueda entrar (su dimensión en x es menor al mayor espacio libre en X).
+Luego, busca entrar en el contenedor, leyendo la información guardada en waste[n° de la última caja guardada][rotación de la nueva caja] como un string que indica la ruta del archivo que guarda las demás cajas en ese contenedor.
+De no ser posible entrar, rota (avanza una columna en waste).
+Si en ningún momento logró entrar, el algoritmo presenta una falla en la cual considera otro contenedor. Esto por la complejidad de aplicar backtracking más complejo.
 
 ### Algoritmo Joaquín
 (Pseudocódigo)
