@@ -1,21 +1,23 @@
 
-# 1. INTRODUCCIÓN
+## 1. INTRODUCCIÓN
 el mismo que en su trabajo final
-# 2. MARCO CONCEPTUAL
+## 2. MARCO CONCEPTUAL
 el mismo que en su trabajo final
-3. OBJETIVO
+## 3. OBJETIVO
 el mismo que en su trabajo final
-4. INTERPRETACIÓN
-Para resolver el problema de empaquetamiento en 3 dimensiones fueron utilizadas distintas técnicas. La programación dinámica permite una mayor profundidad en la recursividad, y agiliza el cálculo. Muchos acercamientos a la resolución de problemas en un espacio de búsqueda se ven beneficiados con esto. Para el trabajo, se procuró un acercamiento backtracking, que retrocede en el árbol del espacio de búsqueda cuando ve que una solución no es la adecuada. Al igual que el trabajo parcial se puso en contexto real, el problema de empaquetamiento se ve reflejado en la organización de paquetes en contenedores. Por ejemplo, en barcos que transportan carga internacional en grandes contenedores, una mejora en la administración de espacio no solo disminuiría los costos al poder llevar más carga. También reduciría
+## 4. INTERPRETACIÓN
+La fuerza bruta es una técnica que consiste en aplicar instrucciones al programa para que este puede realizar el trabajo de la manera más eficiente posible, sin perder la finalidad de encontrar el mejor resultado. El algoritmo greedy por otro lado, consta en tomar la decisión que mas le convenga al programa en ese momento sin pensar en estados más adelante, esto se uso para tanto armar las bases como para construir las torres. Aunque no se pudo aplicar en el programa, el uso de backtracking hubiera sido de gran utilidad en este programa para intentar encontrar la mejor respuesta. Backtracking consta en pasar por una series de estados a partir de un estado inicial probando cual de estos lo acerca a su estado final. En el problema backtracking se hubiera usado para mover las orientaciones de las torres ya que pasar por cada posible estado seria extremadamente largo llegando a se fuerza bruta. Tanto la fuerza bruta como la técnica greedy, tienen cientos de aplicaciones en al vida real, un ejemplo para greedy es su uso en algoritmos como kruskal, el cual siempre elige la menor distancia disponible para encontrar el árbol de expansión mínima de un grafo. Backtracking es usado para predecir movimientos en cualquier ambiente que tenga una serie de reglas las cuales seguir, como los juegos de ajedrez o sudoku.
 
-5. REPRESENTACIÓN
-Como “cajas”, con coordenadas tridimensionales, con tamaños determinados por su formato, definido en los datos de entrada. Dentro del programa, los arreglos han definido de manera abstracta tanto al contenedor como las cajas. Para un ahorro de memoria, los formatos de cajas con sus respectivos tamaños están definidos en un arreglo aparte, mientras que las cajas como parámetros están en arreglos que guardan su formato, posición y rotación.
-
-6. CALCULO
+## 5. REPRESENTACIÓN
+Para representar los datos se creo una clase paralelepípedo que contiene el id,el ancho,largo,alto y la posición de la caja, junto con su rotación. Estos objetos se guardan en el arreglo MyRec que es una lista de listas, ya que habrán casos en donde un mismo tipo de caja se repita varias veces. Una vez de corre el algoritmo los datos se representan mediante un gráfico 3d que muestra la posición de cada caja en un contenedor.
+## 6. CALCULO
 ¿Cómo mediría cuantitativamente el rendimiento de su solución al trabajo final?
+La mejor manera de medir que tan eficiente es el algoritmo es mediante la cantidad de contenedores que se deberán usar para empaquetar las cajas. Ya que en un escenario real no importa lo que sobra en la caja si es que no se tienen más objetos que enviar.
 ¿Cual es la complejidad temporal en el peor caso de su algoritmo?
-7. ANÁLISIS
+## 7. ANÁLISIS
 ¿Cómo cree que afecta el tiempo de desarrollo a su trabajo final? Pudo conseguir su objetivo trazado?, sino cuánto tiempo más hubiera necesitado para ello
+Debido a los trabajos de otros cursos se complico un poco el progreso del algoritmo. No se pudo conseguir el objetivo trazado, ya que en este si se llegaba a implementar backtracking. En vez de tener más tiempo hubiera sido mejor si la segunda practica calificada del curso fuera un poco antes para no tener que dividir el tiempo entre hacer ejercicios y hacer el trabajo final.
 ¿Cree que existen mejores métodos para solucionar el (los) problemas que encontró para su trabajo final?
-8. CONCLUSIONES
+Se sabe las soluciones más cercanas a ser las más optimas usan programación dinámica, por lo que creo que una solución implicando greedy, backtracking y programación dinámica hubiera sido superior a la presentada. Esto de sebe a la posibilidad de poder guardar el resultado de múltiples estados dejados por backtraking y en base a eso haber elegido el mejor.
+## 8. CONCLUSIONES
 las mismas que en su trabajo final
