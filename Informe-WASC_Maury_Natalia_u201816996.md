@@ -22,10 +22,7 @@ Esta estrategia utiliza el concepto de divide y vencerás que es dividir el prob
 Todos los integrantes del grupo estudian ciencias de la computación, por lo que el objetivo del estudiante es reconocer las responsabilidades profesionales y tomar decisiones informadas sobre prácticas de computación basadas en principios legales y éticos.
 
 ## Interpretación
-Para resolver el problema del trabajo final se utilizó la estrategia de programación dinámica.  
-- Como interpreta las técnicas que utilizo para su trabajo final? Es decir, para que sirven dichas técnicas, por ejemplo el algoritmo de Dijkstra sirve para encontrar la ruta mas corta a un destino.
-- Que utilidad real tiene alguna(s) de las técnicas que utilizo para su trabajo final? Por ejemplo el algoritmo de Bellman-Ford se usa en el protocolo de enrutamiento de los routers (RIP)
-
+Para resolver el problema del trabajo final se utilizó la estrategia de programación dinámica. El problema es uno de tipo optimización y es uno de los casos donde utilizar programación dinámica funciona mejor. Por ello se utilizó esta técnica para intentar resolver el problema de empaquetamiento o problema de la mochila. Al resolver este problema se puede aplicar en un contexto real. Un caso sería las importaciones que utilizan contenedores para transportar el material, producto, etc. Al maximizar la cantidad de productos que pueden llevar y hacer la menor cantidad de viajes, tiene un impacto económico para la empresa debido a que tendrá que pagar menos en transporte, costo de gasolina, contenedor para transportar los elementos, etc. y uno ambiental porque se desechan menos desechos al realizar una menor cantidad de viajes.
 
 ## Representación
 Para representar los datos se utilizaron diversas estructuras de datos que se explicaran a continuación:
