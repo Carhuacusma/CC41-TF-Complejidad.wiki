@@ -65,12 +65,35 @@ def AlgoritmoNatalia(MyRec, cc, cn):
     dxz = 0                      
     dyz = 0
 
-
     for i in range(MyRec):
        vc = MyRec[i].ancho * MyRec[i].largo * MyRec[i].alto
        if vc <= vd:
-          
+           dxy = BuscarEspacioDisponible(PlanoXY, Ancho, Largo)
+           dyz = BuscarEspacioDisponible(PlanoYZ, Largo, Alto)
+           dxz = BuscarEspacioDisponible(PlanoXZ, Ancho, Alto)
 
+           if MyRec[i].ancho <= dxy and MyRec[i].largo <= dyz and  MyRec[i].alto <= dxz:
+                ColocarCaja(PlanoXY, Ancho, Largo, MyRec[i].ancho, MyRec[i].largo)
+                ColocarCaja(PlanoYZ, Largo, Alto, MyRec[i].largo, MyRec[i].alto)
+                ColocarCaja(PlanoXZ, Ancho, Largo, MyRec[i].ancho, MyRec[i].alto)
+                cc.append(MyRec[i])
+                vd -= vc
+       else:
+           for j in range(len(cn)):
+                avc = cn[j].ancho * cn[j].alto * cn[j].largo
+                if avc <= vd:
+                    if cn[i].ancho <= dxy and cn[j].largo <= dyz and cn[i].alto <= dxz:
+                        ColocarCaja(PlanoXY, Ancho, Largo, cn[i].ancho, cn[j].largo)
+                        ColocarCaja(PlanoYZ, Largo, Alto, cn[i].largo, cn[j].largo)
+                        ColocarCaja(PlanoXZ, Ancho, Alto, cn[i].ancho, cn[j].alto)
+                        cc.append(cn[i])
+                        del cn[i]
+                        vd -= avc
+                
+                else:
+                    cn.append(MyRec[i])
+      vo = v - vd
+          
 
 ### Algoritmo Dante
 Debido a la elevada complejidad de resolver el problema de empaquetamiento en tres dimensiones de manera eficiente, el planteamiento que se ha tenido busca evitar elevar demasiado el tiempo de cálculo aplicando programación dinámica. Esto implica que se necesitará memoria.
