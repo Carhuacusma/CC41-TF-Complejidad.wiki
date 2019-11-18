@@ -56,7 +56,7 @@ Otras variables utilizadas para elaborar la solución son:
 Para poder visualizar el resultado donde se muestra el resultado de todas las cajas que hay en el contenedor, se ha utilizado unos planos coordenados que muestran objetos en el espacio. Es decir, se ha utilizado un plano con 3 dimensiones: eje x, eje y, eje z.
 
 ## Cálculo
-Para medir cuantitativamente el rendimiento de la solución del trabajo final se tomarán en cuenta los recursos utilizados que son la memoria y el tiempo de ejecución. En el caso de la memoria, se hará una tabla donde se compararán los recursos usados y cuánta memoria utiliza cada uno. Para el tiempo se considerará su complejidad en el peor caso, es decir en su notación Big O.
+Para medir cuantitativamente el rendimiento de la solución del trabajo final se tomarán en cuenta los recursos utilizados que son la memoria y el tiempo de ejecución. En el caso de la memoria, se hará una tabla donde se compararán los recursos usados y cuánta memoria utiliza cada uno. Para el tiempo se considerará su complejidad en el peor caso, es decir en su notación Big OLa complejidad del algoritmo es: O(n*(m*(Alto* Ancho + Alto* Largo + Ancho * Largo))) donde n es la cantidad de cajas totales y m las cajas a reevaluar que no entraron incialmente
 
 Para visualizar la tabla que contiene los datos de memoria:
 
