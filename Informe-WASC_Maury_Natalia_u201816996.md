@@ -16,13 +16,13 @@ Es una técnica utilizada para resolver problemas que requieren un espacio de b�
 Si un problema al dividirlo, los sub-problemas son iguales al problema inicial; entonces el problema inicial puede resolverse al resolver los sub-problemas. Para poder realizar esto, los sub-problemas deben ser resueltos de forma recursiva y luego combinarlos para poder resolver el problema inicial planteado.
 
 ### Programación Dinámica:
-Esta estrategia combina el concepto de la estrategia divide y vencerás, pero superpone los subproblemas encontrados para que así la solución al problema pueda ser trivial.
+Esta estrategia cutiliza el concepto de divide y vencerás que es dividir el problema en subproblemas para hallar la solución al problema principal. No obtante, a diferencia de divide y vencerás, no combina los subproblemas para encontrar la solución al problema principal. Programación dinámica resuelve cada subproblema una vez y guarda la solución en una table, por ello, es que cuando se encuentra un subproblema que comparte una solución que ya ha encontrado antes, no la computa de nuevo porque ya la tiene en una tabla por lo que evita realizar cálculos u operaciones de más. La programación dinámica se aplica principalmente a problemas de optimización. Cuando se desarrolla un algoritmo que utiliza programaicón dinámicase sigue una secuencia de 4 pasos. El primer paso es definir la estructura de la solución más óptima. El segundo paso es recursivamente definir la solución óptima. El tercer paso es computar del valor de una solución óptima. El último paso es construir la solución optima con la información ya computada.
 
 ## Objetivo
 Todos los integrantes del grupo estudian ciencias de la computación, por lo que el objetivo del estudiante es reconocer las responsabilidades profesionales y tomar decisiones informadas sobre prácticas de computación basadas en principios legales y éticos.
 
 ## Interpretación
-La técnica que se utilizó para resolver el problema del trabajo final fue programación dinámica. 
+Para resolver el problema del trabajo final se utilizó la estrategia de programación dinámica.  
 - Como interpreta las técnicas que utilizo para su trabajo final? Es decir, para que sirven dichas técnicas, por ejemplo el algoritmo de Dijkstra sirve para encontrar la ruta mas corta a un destino.
 - Que utilidad real tiene alguna(s) de las técnicas que utilizo para su trabajo final? Por ejemplo el algoritmo de Bellman-Ford se usa en el protocolo de enrutamiento de los routers (RIP)
 
