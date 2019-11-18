@@ -115,13 +115,16 @@ De no ser posible entrar, rota (avanza una columna en waste).
 Si en ningún momento logró entrar, el algoritmo presenta una falla en la cual considera otro contenedor. Esto por la complejidad de aplicar backtracking más complejo.
 
 ### Algoritmo Joaquín
-(Pseudocódigo)
+En base al problema dado, y a su gran complejidad, se han tomado una serie de decisiones que facilitaran la elección de las posiciones de las cajas. Las elecciones, estructuras y el orden son:
+* El cambio en el sentido de los rectángulos: Lo primero que se debe hacer es cambiar el sentido de las "cajas" para que su dimensión X sea la mayor, seguida por la dimensión en Y. Como resultado de esto la dimensión Z siempre es la menor.
+* Orden de los paralelepípedos: En segunda instancia, se debe ordenar el arreglo de rectángulos, llamado MyRec, según el tamaño en X. Esto nos permite estar seguros de que cada elemento es igual o mas pequeño que el anterior, en cuanto respecta a X.
+* Se construyen las estructuras "Tower": Estos elementos se construyen apilando cajas una sobre otra hasta llegar al tope en Z. La creación de cada tower va de abajo para arriba. Para saber en donde se debe poner la primera caja se tiene un arreglo pos que tiene dentro una coordenada del plano, este comienza en (0,0,0). El programa ubica las cajas "bases" de las towers dimensión por dimensión. Es decir, cada vez que se elige el lugar de una base, al arreglo pos aumenta en su primer elemento, se le suma el lado de la caja que acaba de ser puesta, debido a que este le corresponde a X, el segundo a Y y el tercero a Z. Una vez que se llena el espacio disponible en x su variable correspondiente en el arreglo se reinicia y al segundo elemento de pos se le suma el ancho que tienen las cajas que tienen como parte de su coordenada x =0. El ciclo se repite hasta que acabe el espacio en y, no nos preocupamos por z ya que las torres ocupan ese espacio. Cuando se elige la base la torre se construye y una vez terminada busca el espacio para la siguiente base.
 
 ## Validación de Resultados y Discusión: Muestra tablas comparativas del consumo de recursos de memoria y tiempo.
 Para realizar la validación de resultados se realizaran tablas comparativas del consumo de recursos como la memoria y el tiempo.
 
 ## Conclusiones y Trabajos Futuros: Emite juicios considerando el impacto de la solución propuesta en el contexto global, impacto social, ambiental y económico
-La solución presentada tiene diversos impactos en diferentes ámbitos como el global, social, ambiental y económico, por lo que se expicará detalladamente cada uno de ellos a continuación:
+La solución presentada tiene diversos impactos en diferentes ámbitos como el global, social, ambiental y económico, por lo que se explicará detalladamente cada uno de ellos a continuación:
 
 ### Impacto social:
 
@@ -129,6 +132,7 @@ La solución presentada tiene diversos impactos en diferentes ámbitos como el g
 El problema de empaquetamiento se ve reflejado en la organización de paquetes en contenedores de cualquier tipo. Por ejemplo, en barcos que transportan carga internacional en grandes contenedores, una mejora en la administración de espacio no solo disminuiría los costos al poder llevar más carga. También reduciría la cantidad de viajes necesarios para llevar estos productos, disminuyendo consumo de combustibles, e incluso el riesgo de derrames contaminantes al tener menos tráfico en el mar.
 
 ### Impacto global:
+Todo lo que se quiera transportar se tiene que empaquetar. Es algo obvio y que se hace al rededor del mundo ya sea para celulares que se tienen que transportar desde una fabrica a sus tiendas respectivas o para enviar víveres a quienes más lo necesiten. Independientemente de ello, un empaquetamiento eficiente reduce el numero de entregas que se tienen que hacer juntos el costo de este. Esto facilita y mejora las conexiones entre cualquier entidad que que se encuentra a distancia de otra.
 
 ### Impacto económico:
 Al realizar menos cantidad de viajes para transportar los elementos en un contenedor maximizando la mayor cantidad de elementos transportados la compañía puede ahorrar en temas de transporte y pagar menos contenedores para movilizar los elementos. Por ello, la solución al problema de empaquetamiento tiene un impacto positivo económicamente porque permitirá optimizar la cantidad de viajes realizados, también puede ahorrar en el combustible utilizado para transportar el material y no utilizar contenedores de más ello.
