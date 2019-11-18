@@ -1,9 +1,18 @@
 ### 1. INTRODUCCIÓN
-- el mismo que en su trabajo final
+
+Durante el ciclo se han visto diversos algoritmos para realizar programas eficientes y de complejidad baja en su peor caso. Para ello se utilizan estrategias como fuerza bruta, backtracking, programación dinámica, uso de grafos, etc. Por este motivo para resolver el problema de empaquetamiento propuesto en el trabajo final se utilizarán los algoritmos aprendidos durante el ciclo académico para que sea lo más eficiente posible. Cada integrante del grupo deberá presentar una solución diferente al mismo problema.
+
 ### 2. MARCO CONCEPTUAL
-- el mismo que en su trabajo final
+
+Backtracking:
+Es una técnica utilizada para resolver problemas que requieren un espacio de búsqueda. Esta técnica utiliza los legales para verificar si el estado es posible, y en caso sea continúa recursivamente para ver si por ese estado se puede llegar al estado objetivo. En caso se llegue a un estado en el que no se llegará a la solución, regresa al estado anterior para probar siguiente estado. Se recomienda utilizar mayormente en problemas de mayor escala porque se basa en la recursividad para resolver el problema. Por ello, si se aplica en un problema de una escala menor o muy pequeña, por la recursividad hará que la complejidad del problema en su peor caso aumente. Para calcular la complejidad se debe de utilizar el teorema maestro para el caso de la recursividad.
+Programación dinámica:
+Según Cormen, Leiserson, Rivest y Stein, esta estrategia utiliza el concepto de divide y vencerás que es dividir el problema en subproblemas para hallar la solución al problema principal. No obstante, a diferencia de divide y vencerás, no combina los subproblemas para encontrar la solución al problema principal. Programación dinámica resuelve cada subproblema una vez y guarda la solución en una tabla, por ello, es que cuando se encuentra un subproblema que comparte una solución que ya ha encontrado antes, no la computa de nuevo porque ya la tiene en una tabla por lo que evita realizar cálculos u operaciones de más. La programación dinámica se aplica principalmente a problemas de optimización. Cuando se desarrolla un algoritmo que utiliza programación dinámica sigue una secuencia de 4 pasos. El primer paso es definir la estructura de la solución más óptima. El segundo paso es recursivamente definir la solución óptima. El tercer paso es computar del valor de una solución óptima. El último paso es construir la solución óptima con la información ya computada (Cormen, Leiserson, Rivest, Stein; 2009).
+
 ### 3. OBJETIVO
-- el mismo que en su trabajo final
+
+Todos los integrantes del grupo estudian ciencias de la computación, por lo que el objetivo del estudiante es reconocer las responsabilidades profesionales y tomar decisiones informadas sobre prácticas de computación basadas en principios legales y éticos.
+
 ### 4. INTERPRETACIÓN
 
 Para resolver el problema de empaquetamiento en 3 dimensiones fueron utilizadas distintas técnicas. La programación dinámica permite una mayor profundidad en la recursividad, y agiliza el cálculo. Muchos acercamientos a la resolución de problemas en un espacio de búsqueda se ven beneficiados con esto. Para el trabajo, se procuró un acercamiento backtracking, que retrocede en el árbol del espacio de búsqueda cuando ve que una solución no es la adecuada.
