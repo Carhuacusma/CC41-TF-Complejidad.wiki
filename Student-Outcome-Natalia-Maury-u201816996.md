@@ -19,3 +19,5 @@ La ética se demuestra con los commits donde se puede verificar el avance del tr
 Concepto.de (S/F). Ética profesional. Recuperado de https://concepto.de/etica-profesional/ [Consultado el 17 de octubre del 2019].
 
 Concepto.de (S/F). Profesionalismo. Recuperado de https://concepto.de/profesionalismo/ [Consultado el 17 de octubre del 2019].
+
+Colegio de ingenieros del Perú (2018). CÓDIGO DE ÉTICA DEL COLEGIO DE INGENIEROS DEL PERÚ. Recuperado de http://www.cip.org.pe/publicaciones/reglamentosCNCD2018/codigo_de_etica_del_cip.pdf [Consultado el 22 de noviembre del 2019]
